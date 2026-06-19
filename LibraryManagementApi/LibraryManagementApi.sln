@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManagementApi", "LibraryManagementApi\LibraryManagementApi.csproj", "{187D3E01-D119-4B94-96A9-E7E108F634E4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{0030C70D-6707-44DE-967F-67302845BBE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "BLL\BLL.csproj", "{6D910321-3F29-4CE7-8505-3F32BA883E96}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{187D3E01-D119-4B94-96A9-E7E108F634E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{187D3E01-D119-4B94-96A9-E7E108F634E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{187D3E01-D119-4B94-96A9-E7E108F634E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{187D3E01-D119-4B94-96A9-E7E108F634E4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0030C70D-6707-44DE-967F-67302845BBE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0030C70D-6707-44DE-967F-67302845BBE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0030C70D-6707-44DE-967F-67302845BBE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0030C70D-6707-44DE-967F-67302845BBE5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D910321-3F29-4CE7-8505-3F32BA883E96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D910321-3F29-4CE7-8505-3F32BA883E96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D910321-3F29-4CE7-8505-3F32BA883E96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D910321-3F29-4CE7-8505-3F32BA883E96}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {52B8127B-F8EF-48F9-8965-FC305F492941}
+	EndGlobalSection
+EndGlobal
